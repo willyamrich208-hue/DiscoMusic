@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, Signature
+-keepclassmembers class com.melodify.app.data.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class androidx.media3.** { *; }

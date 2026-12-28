@@ -1,0 +1,12 @@
+node_modules
+dist
+storage
+.env
+.env.*
+!.env.example
+.git
+.aistudio
+android-native/.gradle
+android-native/.kotlin
+android-native/app/build
+*.log

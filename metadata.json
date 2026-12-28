@@ -1,0 +1,8 @@
+{
+  "name": "Remix Melodify Downloader",
+  "description": "Download songs seamlessly, copy your favorite music player\u0027s exact interface, and easily manage your offline tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

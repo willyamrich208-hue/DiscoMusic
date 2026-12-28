@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="melodify_bg">#0B0B0E</color>
+    <color name="melodify_surface">#121216</color>
+    <color name="melodify_accent">#EFF266</color>
+</resources>
